@@ -40,6 +40,7 @@ BuildRequires:	cmake(KF6XmlGui)
 BuildRequires:	cmake(KF6DNSSD)
 BuildRequires:	cmake(KF6KIO)
 BuildRequires:	cmake(KF6NotifyConfig)
+BuildRequires:	cmake(KF6Crash)
 BuildRequires:  qt6-qtbase-theme-gtk3
 
 %rename plasma6-kfourinline
